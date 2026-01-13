@@ -1,0 +1,7 @@
+{
+  "name": "NOVPN",
+  "description": "基于 Gemini 2.5 Live 的实时英语学习伴侣，提供语法纠错、发音指导和场景模拟。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
